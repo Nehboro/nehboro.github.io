@@ -1,5 +1,50 @@
 [
   {
+    "id": "tQS3M8PNa882",
+    "time": 1795978518,
+    "title": "[THREAT] topidla.heureka.cz - Score 122",
+    "tags": [
+      "rotating_light",
+      "shield",
+      "score_122"
+    ],
+    "source": "extension",
+    "url": "https://topidla.heureka.cz/fenix-ecosun-300-u-plus/#prehled/",
+    "host": "topidla.heureka.cz",
+    "score": 122,
+    "body": "**URL:** `https://topidla.heureka.cz/fenix-ecosun-300-u-plus/#prehled/`\n**Host:** `topidla.heureka.cz`\n**Score:** 122 / 100\n**Reported:** 2026-11-29 18:55:18 UTC\n**Extension:** v1.0.0\n\n### Page Info\n**Title:** Fenix Ecosun 300 U+ od 2 490 Kč - Heureka.cz\n**Description:** Výkonný sálavý panel se skvěle hodí pro vytápění bytových i nebytových prostor. Opatřen je tepelnou pojistkou a je možné ho instalovat i ve vertikální poloze na...\n**Language:** cs\n**Protocol:** https:\n**Referrer:** https://www.arecenze.cz/infrapanely/\n\n### Page Structure\n**Forms:** 1 | **Password/text/email inputs:** 0\n**Iframes:** 2 | **External scripts:** 31 | **Links:** 159\n\n### Detections\n- **CRYPTO ADDRESS SWAP** *(+2pts)*: Crypto address near clipboard API - possible address swap\n  > `175ed6a97724823fb5f9696d521276ac`\n- **CRYPTO ADDRESSES LISTED** *(+18pts)*: 2 crypto addresses (BTC) on page\n  > `175ed6a97724823fb5f9696d521276, 3412c73f6874cd12e61bf99bcb442a`\n- **FAKE OS UI** *(+10pts)*: Fake system UI: 7 fake window UI elements\n  > `7 fake window UI elements`\n- **FAKE URL BAR** *(+40pts)*: Fake URL bar / BitB: fake certificate indicator\n  > `fake certificate indicator`\n- **IFRAME INJECTION** *(+18pts)*: Dynamically created hidden iframe detected\n  > `createElement(\"iframe\") + hidden styling`\n- **SEARCH HIJACKING** *(+22pts)*: Search hijacking: search settings manipulation in code\n  > `search settings manipulation in code`\n- **VISUAL BRAND IMPERSONATION** *(+12pts)*: Page visually impersonates Apple (4 visual signals) on non-official domain topidla.heureka.cz\n  > `favicon:https://cdn.heureka.group/fe/hasty-images/latest/brand/heure | colors:2 brand colors matched`\n\n### Extracted URLs (100)\n- `https://topidla.heureka.cz/fenix-ecosun-300-u-plus/`\n- `https://www.heureka.cz/favicon.ico`\n- `https://cdn.heureka.group/fe/hasty-styles/13.1.0/essentials.css`\n- `https://cdn.heureka.group/fe/hasty-images/latest/font/source-sans-variable-cs.woff2`\n- `https://cdn.heureka.group/fe/hasty-components/13.8.1/index.esm.css`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/css/70cfce7f385d13a0.css`\n- `https://cdn.heureka.group/fe/hasty-styles/13.2.0/essentials.css`\n- `https://cdn.heureka.group/hd/v1.80.0/css/bundle.css`\n- `https://cdn.heureka.group/fe/hasty-icons/3.3.0/clips.svg`\n- `https://cdn.heureka.group/fe/hasty-icons/3.3.0/icons.svg`\n- `https://cdn.heureka.group/fe/hasty-icons/3.3.0/icons.cjs.js`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/manifest-app.json`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/favicon-32x32.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/favicon-194x194.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/android-chrome-192x192.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/favicon-16x16.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-57x57.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-60x60.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-72x72.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-76x76.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-114x114.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-120x120.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-144x144.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-152x152.png`\n- `https://cdn.heureka.group/fe/hasty-images/latest/brand/heureka-cz/icons/apple-touch-icon-180x180.png`\n- `https://cdn.heureka.group/nvgtn/v1.98.0/styles/82b1b90f6fb5bef36ec8.bundle.css`\n- `https://cdn.heureka.group/ftr/v2.53.1/styles/45e913429f2940e90a71.bundle.css`\n- `https://im9.cz/ks/cz/pre-footer/css/critical.css`\n- `//cdn.qwtag.com/b601cd28-0e7c-4f4c-b408-8f88ff76e2b3/qw.js`\n- `https://sdk.privacy-center.org/a395b1ec-5200-4fcc-98ba-520bc8992f2b/loader.js?target=topidla.heureka.cz`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/polyfills-42372ed130431b0a.js`\n- `https://cdn.heureka.group/fe/shared-libs/react@18.3.1/umd/react.production.min.js`\n- `https://cdn.heureka.group/fe/shared-libs/react-dom@18.3.1/umd/react-dom.production.min.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/418.e1b849efc9f1e6ba.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/986.61e0729a57e13005.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/webpack-232d78025aa8540e.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/framework-4f5abb943364fdc0.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/main-0d07e109dbf4b24a.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/pages/_app-342b2bb9a6dad1a5.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/923-129faad5e21b7be8.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/pages/%5Bproduct%5D-6f247db53a44e27e.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/Yb4meFD3Bx5Q9eKcMensD/_buildManifest.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/Yb4meFD3Bx5Q9eKcMensD/_ssgManifest.js`\n- `https://cdn.speedcurve.com/js/lux.js?id=4251634207`\n- `https://cdn.heureka.group/fe/hasty-icons/3.0.0/icons.cjs.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/78.e5ce8cee0ea6f294.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/355.f05eeb2ddb75af7f.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/56.9314d60fd1fbf3b4.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/230-0929c8b5a3cfd0a2.js`\n- `https://cdn.heureka.group/prdctdtl/6029c645/_next/static/chunks/594.a3da74e46d3a9bc1.js`"
+  },
+  {
+    "id": "Pclxg5PaSuq0",
+    "time": 1795972167,
+    "title": "[THREAT] opensearch.org - Score 149",
+    "tags": [
+      "rotating_light",
+      "shield",
+      "score_149"
+    ],
+    "source": "extension",
+    "url": null,
+    "host": "opensearch.org",
+    "score": 149,
+    "body": "*(Attachment expired — original report unavailable)*\n\n**Title:** [THREAT] opensearch.org - Score 149"
+  },
+  {
+    "id": "tf8pWiHbFVuu",
+    "time": 1795957333,
+    "title": "[THREAT] www.pornhub.com - Score 166",
+    "tags": [
+      "rotating_light",
+      "shield",
+      "score_166"
+    ],
+    "source": "extension",
+    "url": null,
+    "host": "www.pornhub.com",
+    "score": 166,
+    "body": "*(Attachment expired — original report unavailable)*\n\n**Title:** [THREAT] www.pornhub.com - Score 166"
+  },
+  {
     "id": "BrBObBplHsWE",
     "time": 1795947973,
     "title": "[THREAT] www.laskakit.cz - Score 139",
